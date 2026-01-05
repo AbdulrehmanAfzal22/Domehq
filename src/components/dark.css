@@ -1,0 +1,156 @@
+
+.language-selector {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 150px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+  top: 30px;
+  left: -30px;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+.language-selector:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-menu a:hover {
+  background-color: #ddd;
+}
+
+
+.dark .full{
+    background-color: #000000;
+}
+
+.dark .navbar {
+  background-color: rgba(18, 18, 18, 0.8);
+  backdrop-filter: blur(10px);
+}
+.dark .section-header h2 {
+  color: white;
+}
+.dark .bold,
+.dark .nav-links a,
+.dark .description,
+.dark .card-description,
+.dark .blur,
+.dark .service-description,
+.dark .feature-item div {
+  color: #ffffff;
+}
+.dark .main-heading{
+  color: #000000; 
+  
+}
+.dark .other-software-section h2 {
+color: white;
+}   
+
+
+.dark .feature-item strong {
+  color: rgb(255, 255, 255);
+}
+.dark .about-subheading{
+  color: white;
+}
+.dark .about-description{
+  color: white;
+}
+.dark .main-heading{
+  color: white;
+}
+.dark .stats-card {
+  background-color: #101010;
+  color: white
+}
+
+.dark .icon-container {
+  background-color: #4a0000;
+}
+
+.dark .stats-subheading {
+  color: #d60000;
+}
+
+.dark .card,
+.dark .tool-card,
+.dark .software-card,
+.dark .mission-card,
+.dark .vision-card {
+  background-color: #101010;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+.dark .ai-button{
+  border: 1px solid red;
+  color:  white;
+  background-color: black;
+}
+.dark .coming-soon{
+  background-color: black;
+  border: 1px solid red;
+  color: white;
+}
+.dark .card button,
+.dark .notify-button,
+.dark .explore-button {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+}
+
+.dark .card button:hover,
+.dark .notify-button:hover,
+.dark .explore-button:hover {
+  background-color: #ff0000;
+}
+
+.dark .swiftstart-card {
+  background: #101010;
+  color: white;
+}
+
+.dark .footer {
+  background-color: #000000;
+  color: white;
+}
+
+.dark .footer-tagline,
+.dark .footer-column li,
+.dark .footer-bottom p {
+  color: #aaaaaa;
+}
+
+.dark .footer-column li:hover {
+  color: #ff0000;
+}
+
+.dark .income-stream-section {
+  background: linear-gradient(to bottom right, #330000, #1e1e1e);
+}
+
+
+.dark .highlighted-text {
+  color: #ff3333;
+}
+.dark .heading{
+  color: #ffffff;
+}
+.dark .theme{
+  color: white;
+}

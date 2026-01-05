@@ -1,0 +1,130 @@
+.about-section {
+  text-align: center;
+  padding: 80px 20px;
+  /* background-color: #f9f9f9; */
+}
+
+.about-heading {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-subheading {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.highlighted-text {
+  color: red;
+  font-weight: bold;
+}
+
+.about-description {
+  font-size: 1.2rem;
+  color: #555;
+  margin: 15px 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-description:first-of-type {
+  font-weight: bold;
+}
+
+.mission-vision-section {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 0px 20px;
+}
+
+.mission-card, .vision-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  width: 39%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.icon-container {
+  background-color: #e6b3b3;
+  padding: 15px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.icon {
+  font-size: 24px;
+  color: red;
+}
+
+.card-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.card-description {
+  font-size: 1rem;
+  color: #000000;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.blur{
+    color: #666;
+    margin-top: 13px;
+}
+.highlighted-text {
+  color: red;
+  font-weight: bold;
+}
+
+
+
+
+.income-stream-section {
+  background: linear-gradient(to bottom right, #f8d7da, #f1f1f1);
+  padding: 80px 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 100px;
+}
+
+.main-heading {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.subheading {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background-color: #e60000;
+  color: white;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #c10000;
+}
+
