@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from "react";
 import "./navbar.css";
-import { Link } from "react-router-dom";
+import { Link } from "react-scroll";
 import { FaMoon, FaGlobe, FaSun } from "react-icons/fa";
-import "./dark.css";
+import HeroSection from "./hero";
+import './dark.css'
 
 function Navbar() {
   const [darkMode, setDarkMode] = useState(false);
@@ -13,7 +14,6 @@ function Navbar() {
     setDarkMode(prev => !prev);
   };
 
-  // Apply dark mode to body
   useEffect(() => {
     document.body.classList.toggle("dark", darkMode);
   }, [darkMode]);
@@ -32,26 +32,24 @@ function Navbar() {
 
         <ul className="nav-links">
           <li>
-            <Link to="/products">
-              {language === "en" ? "Products" : "المنتجات"}
+            
+            <Link to="Software" smooth={true} duration={500}>
+              {language === "en" ? "Products" : "الرئيسية"}
             </Link>
           </li>
-
           <li>
-            <Link to="/coming-soon">
-              {language === "en" ? "Coming Soon" : "قريباً"}
-            </Link>
-          </li>
-
-          <li>
-            <Link to="/services">
+            <Link to="services" smooth={true} duration={500}>
               {language === "en" ? "Services" : "الخدمات"}
             </Link>
           </li>
-
           <li>
-            <Link to="/about">
+            <Link to="about" smooth={true} duration={500}>
               {language === "en" ? "About Us" : "معلومات عنا"}
+            </Link>
+          </li>
+          <li>
+            <Link to="comingSoon" smooth={true} duration={500}>
+              {language === "en" ? "Coming Soon" : "قريباً"}
             </Link>
           </li>
         </ul>
@@ -62,7 +60,6 @@ function Navbar() {
           onMouseLeave={() => setDropdownVisible(false)}
         >
           <FaGlobe className="theme globe-icon" />
-
           {dropdownVisible && (
             <div className="dropdown-menu">
               <button onClick={() => setLanguage("en")}>🇬🇧 English</button>
@@ -71,7 +68,6 @@ function Navbar() {
           )}
 
           &nbsp;&nbsp;
-
           {darkMode ? (
             <FaSun onClick={toggleDarkMode} className="theme-icon theme" />
           ) : (
