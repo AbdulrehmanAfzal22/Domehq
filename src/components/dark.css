@@ -1,3 +1,4 @@
+/* Dark Mode Styles */
 
 .language-selector {
   position: relative;
@@ -33,18 +34,19 @@
   background-color: #ddd;
 }
 
-
-.dark .full{
-    background-color: #000000;
+.dark .full {
+  background-color: #000000;
 }
 
 .dark .navbar {
   background-color: rgba(18, 18, 18, 0.8);
   backdrop-filter: blur(10px);
 }
+
 .dark .section-header h2 {
   color: white;
 }
+
 .dark .bold,
 .dark .nav-links a,
 .dark .description,
@@ -54,30 +56,30 @@
 .dark .feature-item div {
   color: #ffffff;
 }
-.dark .main-heading{
-  color: #000000; 
-  
-}
-.dark .other-software-section h2 {
-color: white;
-}   
 
+.dark .main-heading {
+  color: white;
+}
+
+.dark .other-software-section h2 {
+  color: white;
+}   
 
 .dark .feature-item strong {
   color: rgb(255, 255, 255);
 }
-.dark .about-subheading{
+
+.dark .about-subheading {
   color: white;
 }
-.dark .about-description{
+
+.dark .about-description {
   color: white;
 }
-.dark .main-heading{
-  color: white;
-}
+
 .dark .stats-card {
   background-color: #101010;
-  color: white
+  color: white;
 }
 
 .dark .icon-container {
@@ -97,16 +99,23 @@ color: white;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
   color: white;
 }
-.dark .ai-button{
+
+.dark .ai-button {
   border: 1px solid red;
-  color:  white;
+  color: white;
   background-color: black;
 }
-.dark .coming-soon{
+
+.dark .ai-button .ai-icon {
+  color: white;
+}
+
+.dark .coming-soon {
   background-color: black;
   border: 1px solid red;
   color: white;
 }
+
 .dark .card button,
 .dark .notify-button,
 .dark .explore-button {
@@ -144,13 +153,36 @@ color: white;
   background: linear-gradient(to bottom right, #330000, #1e1e1e);
 }
 
-
 .dark .highlighted-text {
   color: #ff3333;
 }
-.dark .heading{
+
+.dark .heading {
   color: #ffffff;
 }
-.dark .theme{
+
+.dark .theme {
   color: white;
+}
+
+.dark .cta-btn1 {
+  background-color: #2d2d2d;
+  color: white;
+  border: 1px solid red;
+}
+
+.dark .cta-btn1:hover {
+  background-color: #3d3d3d;
+}
+
+.dark .sub-heading {
+  color: #ff3333;
+}
+
+.dark .next-gen-section h2 {
+  color: #ffffff;
+}
+
+.dark .next-gen-section p {
+  color: #aaaaaa;
 }

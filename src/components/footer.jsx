@@ -15,7 +15,7 @@ function Footer() {
     <div>
               <div className="footer">
           <div className="footer-content">
-            <div className="footer-left">
+            <div className="footer-left" >
               <img 
                 alt="DOME Logo" 
                 loading="lazy" 

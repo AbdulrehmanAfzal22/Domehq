@@ -1,13 +1,12 @@
-
+/* Coming Soon Section - Original Styles */
 .next-gen-section {
   text-align: center;
   padding: 50px 20px;
 }
 
 .coming-soon {
-
   color: #000000;
- border-radius: 10px;
+  border-radius: 10px;
   margin-bottom: 20px;
   padding: 3px;
 }
@@ -47,32 +46,104 @@
 }
 
 .notify-button {
-    background-color: #ffffff;
-    color: #000000;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 0.9rem;
-    transition: background-color 0.3s ease;
-    width: 265px;
-    border: 0.1px solid black;
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+  width: 265px;
+  border: 0.1px solid black;
 }
-
-
-
 
 .status {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background-color: #ff5733;
-    color: white;
-    padding: 5px 10px;
-    border-radius: 18px;
-    font-size: 0.8rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff5733;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 18px;
+  font-size: 0.8rem;
 }
 
+/* Tablet Screens (768px - 1024px) */
+@media (max-width: 1024px) {
+  .next-gen-section h2 {
+    font-size: 2.2rem;
+  }
 
+  .tool-card {
+    width: 320px;
+  }
 
+  .notify-button {
+    width: 100%;
+  }
+}
 
+/* Mobile Screens (up to 768px) */
+@media (max-width: 768px) {
+  .next-gen-section {
+    padding: 50px 15px;
+  }
+
+  .next-gen-section h2 {
+    font-size: 2rem;
+  }
+
+  .next-gen-section p {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+
+  .tool-card {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .notify-button {
+    width: 100%;
+  }
+}
+
+/* Small Mobile Screens (up to 480px) */
+@media (max-width: 480px) {
+  .next-gen-section {
+    padding: 40px 12px;
+  }
+
+  .next-gen-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .next-gen-section p {
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+  }
+
+  .tool-card {
+    width: 100%;
+    padding: 18px 15px;
+  }
+
+  .tool-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .tool-card p {
+    font-size: 0.85rem;
+  }
+
+  .notify-button {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  .status {
+    font-size: 0.7rem;
+    padding: 3px 8px;
+  }
+}

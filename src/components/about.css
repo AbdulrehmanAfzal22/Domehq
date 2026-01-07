@@ -1,7 +1,6 @@
 .about-section {
   text-align: center;
   padding: 80px 20px;
-  /* background-color: #f9f9f9; */
 }
 
 .about-heading {
@@ -14,6 +13,10 @@
   font-size: 2.5rem;
   color: #333;
   margin-bottom: 20px;
+}
+
+body.dark .about-subheading {
+  color: #fff;
 }
 
 .highlighted-text {
@@ -30,15 +33,21 @@
   margin-right: auto;
 }
 
+body.dark .about-description {
+  color: #ccc;
+}
+
 .about-description:first-of-type {
   font-weight: bold;
 }
 
+/* Mission Vision Section */
 .mission-vision-section {
   display: flex;
   justify-content: center;
   gap: 50px;
   padding: 0px 20px;
+  margin-bottom: 50px;
 }
 
 .mission-card, .vision-card {
@@ -48,6 +57,12 @@
   width: 39%;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   text-align: left;
+}
+
+body.dark .mission-card,
+body.dark .vision-card {
+  background-color: #1e1e1e;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
 }
 
 .icon-container {
@@ -69,6 +84,11 @@
   font-size: 1.5rem;
   font-weight: bold;
   margin-top: 10px;
+  color: #000;
+}
+
+body.dark .card-heading {
+  color: #fff;
 }
 
 .card-description {
@@ -77,17 +97,19 @@
   margin-top: 15px;
   font-weight: bold;
 }
-.blur{
-    color: #666;
-    margin-top: 13px;
-}
-.highlighted-text {
-  color: red;
-  font-weight: bold;
+
+body.dark .card-description {
+  color: #fff;
 }
 
+.blur {
+  color: #666;
+  margin-top: 13px;
+}
 
-
+body.dark .blur {
+  color: #aaa;
+}
 
 .income-stream-section {
   background: linear-gradient(to bottom right, #f8d7da, #f1f1f1);
@@ -100,6 +122,11 @@
   margin-top: 100px;
 }
 
+body.dark .income-stream-section {
+  background: linear-gradient(to bottom right, #3a1f1f, #2a2a2a);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
 .main-heading {
   font-size: 3rem;
   font-weight: bold;
@@ -107,10 +134,18 @@
   margin-bottom: 20px;
 }
 
+body.dark .main-heading {
+  color: #fff;
+}
+
 .subheading {
   font-size: 1.2rem;
   color: #555;
   margin-bottom: 30px;
+}
+
+body.dark .subheading {
+  color: #ccc;
 }
 
 .cta-button {
@@ -128,3 +163,411 @@
   background-color: #c10000;
 }
 
+/* Tablet Screens (768px - 1024px) */
+@media (max-width: 1024px) {
+  .about-heading {
+    font-size: 2.5rem;
+  }
+
+  .about-subheading {
+    font-size: 2rem;
+  }
+
+  .about-description {
+    font-size: 1.1rem;
+    max-width: 700px;
+  }
+
+  .mission-vision-section {
+    gap: 30px;
+    padding: 0 15px;
+  }
+
+  .mission-card, .vision-card {
+    width: 45%;
+    padding: 25px;
+  }
+
+  .card-heading {
+    font-size: 1.3rem;
+  }
+
+  .card-description {
+    font-size: 0.95rem;
+  }
+
+  .income-stream-section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin-top: 80px;
+  }
+
+  .main-heading {
+    font-size: 2.5rem;
+  }
+
+  .subheading {
+    font-size: 1.1rem;
+  }
+
+  .cta-button {
+    padding: 12px 35px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 15px;
+  }
+
+  .about-heading {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .about-subheading {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+  }
+
+  .about-description {
+    font-size: 1rem;
+    max-width: 100%;
+    margin: 12px 0;
+  }
+
+  .mission-vision-section {
+    flex-direction: column;
+    gap: 25px;
+    padding: 0 15px;
+    margin-bottom: 40px;
+  }
+
+  .mission-card, .vision-card {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .icon-container {
+    padding: 12px;
+  }
+
+  .icon {
+    font-size: 20px;
+  }
+
+  .card-heading {
+    font-size: 1.3rem;
+    margin-top: 8px;
+  }
+
+  .card-description {
+    font-size: 0.95rem;
+    margin-top: 12px;
+  }
+
+  .blur {
+    margin-top: 10px;
+    font-size: 0.9rem;
+  }
+
+  .income-stream-section {
+    padding: 50px 20px;
+    max-width: 100%;
+    margin: 60px 15px 0;
+    border-radius: 8px;
+  }
+
+  .main-heading {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+
+  .subheading {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .cta-button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 50px 12px;
+  }
+
+  .about-heading {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+  }
+
+  .about-subheading {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+
+  .about-description {
+    font-size: 0.9rem;
+    margin: 10px 0;
+  }
+
+  .mission-vision-section {
+    gap: 20px;
+    padding: 0 12px;
+    margin-bottom: 30px;
+  }
+
+  .mission-card, .vision-card {
+    padding: 20px 15px;
+  }
+
+  .icon-container {
+    padding: 10px;
+  }
+
+  .icon {
+    font-size: 18px;
+  }
+
+  .card-heading {
+    font-size: 1.2rem;
+  }
+
+  .card-description {
+    font-size: 0.85rem;
+    margin-top: 10px;
+  }
+
+  .blur {
+    margin-top: 8px;
+    font-size: 0.85rem;
+  }
+
+  .income-stream-section {
+    padding: 40px 15px;
+    margin: 50px 12px 0;
+    border-radius: 8px;
+  }
+
+  .main-heading {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+
+  .subheading {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+  .cta-button {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .about-section {
+    padding: 100px 40px;
+  }
+
+  .about-heading {
+    font-size: 3.5rem;
+  }
+
+  .about-subheading {
+    font-size: 3rem;
+  }
+
+  .about-description {
+    font-size: 1.3rem;
+    max-width: 900px;
+  }
+
+  .mission-vision-section {
+    gap: 60px;
+    padding: 0 40px;
+  }
+
+  .mission-card, .vision-card {
+    padding: 40px;
+  }
+
+  .icon-container {
+    padding: 18px;
+  }
+
+  .icon {
+    font-size: 28px;
+  }
+
+  .card-heading {
+    font-size: 1.8rem;
+  }
+
+  .card-description {
+    font-size: 1.1rem;
+  }
+
+  .blur {
+    font-size: 1rem;
+  }
+
+  .income-stream-section {
+    padding: 100px 40px;
+    max-width: 1000px;
+    margin-top: 120px;
+  }
+
+  .main-heading {
+    font-size: 3.5rem;
+  }
+
+  .subheading {
+    font-size: 1.4rem;
+  }
+
+  .cta-button {
+    padding: 18px 50px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .about-section {
+    padding: 120px 60px;
+  }
+
+  .about-heading {
+    font-size: 4rem;
+  }
+
+  .about-subheading {
+    font-size: 3.5rem;
+  }
+
+  .about-description {
+    font-size: 1.5rem;
+    max-width: 1100px;
+  }
+
+  .mission-vision-section {
+    gap: 80px;
+    padding: 0 60px;
+  }
+
+  .mission-card, .vision-card {
+    padding: 50px;
+  }
+
+  .icon-container {
+    padding: 20px;
+  }
+
+  .icon {
+    font-size: 32px;
+  }
+
+  .card-heading {
+    font-size: 2rem;
+  }
+
+  .card-description {
+    font-size: 1.2rem;
+  }
+
+  .blur {
+    font-size: 1.1rem;
+  }
+
+  .income-stream-section {
+    padding: 120px 60px;
+    max-width: 1200px;
+    margin-top: 150px;
+  }
+
+  .main-heading {
+    font-size: 4rem;
+  }
+
+  .subheading {
+    font-size: 1.6rem;
+  }
+
+  .cta-button {
+    padding: 20px 60px;
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .about-section {
+    padding: 150px 80px;
+  }
+
+  .about-heading {
+    font-size: 5rem;
+  }
+
+  .about-subheading {
+    font-size: 4rem;
+  }
+
+  .about-description {
+    font-size: 1.8rem;
+    max-width: 1400px;
+  }
+
+  .mission-vision-section {
+    gap: 100px;
+    padding: 0 80px;
+  }
+
+  .mission-card, .vision-card {
+    padding: 60px;
+  }
+
+  .icon-container {
+    padding: 25px;
+  }
+
+  .icon {
+    font-size: 40px;
+  }
+
+  .card-heading {
+    font-size: 2.5rem;
+  }
+
+  .card-description {
+    font-size: 1.5rem;
+  }
+
+  .blur {
+    font-size: 1.3rem;
+  }
+
+  .income-stream-section {
+    padding: 150px 80px;
+    max-width: 1500px;
+    margin-top: 180px;
+  }
+
+  .main-heading {
+    font-size: 5rem;
+  }
+
+  .subheading {
+    font-size: 2rem;
+  }
+
+  .cta-button {
+    padding: 25px 70px;
+    font-size: 1.8rem;
+  }
+}
