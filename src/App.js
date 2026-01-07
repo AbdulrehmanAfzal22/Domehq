@@ -1,10 +1,9 @@
 import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
-
-import Products from "./pages/Products";
-import Services from "./pages/Services";
-import About from "./pages/About";
-import ComingSoon from "./pages/ComingSoon";
+import Navbar from "./components/navbar";
+import Products from "./components/products";
+import Services from "./components/services";
+import About from "./components/about";
+import ComingSoon from "./components/comingsoon";
 
 function App() {
   return (
